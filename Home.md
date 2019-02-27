@@ -1,1 +1,11 @@
-Welcome to the ss wiki!
+## 翻墙方法大全
+
+### 谷歌浏览器翻墙
+
+### windows翻墙
+
+### mac翻墙
+
+### ios翻墙
+
+### 安卓翻墙
