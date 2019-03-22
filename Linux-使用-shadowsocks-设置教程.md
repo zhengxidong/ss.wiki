@@ -15,13 +15,13 @@
 转到 Shadowsocks [下载页面](https://github.com/shadowsocks/shadowsocks-qt5/releases)。
 点击最新版本的 `Shadowsocks-Qt5-x.x.x-x86_64.AppImage` 进行下载 (`x.x.x`为版本号) 。
 
-![下载客户端](files/images/ubuntu-shadowsockDownload.png)
+![下载客户端](https://github.com/zhengxidong/ss/blob/master/files/linux-shadowsocks-images/ubuntu-shadowsockDownload.png)
 
 #### 2. 安装客户端
 
 右键单击 "Shadowsocks-Qt5-x.x.x-x86_64.AppImage"  > 选择 "Properties" > 单击 "Permissions" > 在"Allow excuting file as program" 上打勾。
 
-![下载客户端](files/images/ubuntu-permission.png)
+![下载客户端](https://github.com/zhengxidong/ss/blob/master/files/linux-shadowsocks-images/ubuntu-permission.png)
 
 ## 配置 Shadowsocks 账号
 
@@ -37,7 +37,7 @@
 
 * 双击`Shadowsocks-Qt5-x.x.x-x86_64.AppImage` > "Connection" > "Add" > "Manually"。
 
-![Ubuntu 手动设置](files/images/ubuntu-manually.png)
+![Ubuntu 手动设置](https://github.com/zhengxidong/ss/blob/master/files/linux-shadowsocks-images/ubuntu-manually.png)
 
 * 填写 "Server Address" （为你的节点服务器地址）> 填写"Server Port"（为你的服务端口) > 填写 "Password" （为你的登陆密码)。
 
@@ -45,7 +45,7 @@
 
 >勾选 "Auto connect to connect on application start", 将会在开启 Shadowsocks-QT5 时自动连接至该服务器。
 
-![服务器设置](files/images/ubuntu-shadowsocksSetting.png)
+![服务器设置](https://github.com/zhengxidong/ss/blob/master/files/linux-shadowsocks-images/ubuntu-shadowsocksSetting.png)
 
 #### 您也可以通过二维码方式单独增加节点，在您的计算机上， 执行下列操作：
 此二维码同样适用于其他客户端。
@@ -54,7 +54,7 @@
 
 * 点击 "Connect" 图标 。
 
-![二维码设置](files/images/ubuntu-QR.png)
+![二维码设置](https://github.com/zhengxidong/ss/blob/master/files/linux-shadowsocks-images/ubuntu-QR.png)
 
 ## 命令行客户端
 ### 1. 安装：
