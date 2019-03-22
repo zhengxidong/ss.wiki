@@ -13,10 +13,11 @@
 
   https://github.com/bannedbook/fanqiang/wiki
 
+* 蓝灯科学上网
+
+  [lantern](https://github.com/getlantern/lantern)
+
 Linux 翻墙
 
 https://github.com/shadowsocks/shadowsocks-qt5/wiki/Installation
 
-客户端下载
-
-https://github.com/shadowsocks/shadowsocks-qt5/releases
