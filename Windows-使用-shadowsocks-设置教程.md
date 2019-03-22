@@ -83,7 +83,7 @@
 ## 	配置 Firefox 的代理
 
 **如需使用 Firefox 浏览器	通过代理浏览网页，请参考下面链接：**  
-[Firefox上设置代理](7-1-firefox-setup-guide-cn.md)
+[Firefox上设置代理](https://github.com/zhengxidong/ss/wiki/Firefox---Proxy-SwitchyOmega-%E8%AE%BE%E7%BD%AE)
 
 
 ## 配置 Chrome 的代理
