@@ -8,7 +8,7 @@
 
 * [MacOS](https://github.com/zhengxidong/ss/wiki/Mac-%E4%BD%BF%E7%94%A8-shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
 
-* Windows
+* [Windows](https://github.com/zhengxidong/ss/wiki/Windows-%E4%BD%BF%E7%94%A8-shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
 
 * IOS
 
