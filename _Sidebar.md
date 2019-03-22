@@ -4,7 +4,7 @@
  
 ## shadowsocks 客户端
 
-* Linux
+* [Linux](https://github.com/zhengxidong/ss/wiki/Linux-%E4%BD%BF%E7%94%A8-shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
 
 * [MacOS](https://github.com/zhengxidong/ss/wiki/Mac-%E4%BD%BF%E7%94%A8-shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
 
