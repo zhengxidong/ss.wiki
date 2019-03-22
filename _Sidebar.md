@@ -16,4 +16,4 @@
 
 ## 浏览器
 
-* [gu](https://github.com/zhengxidong/ss/wiki/Chrome-%E6%8F%92%E4%BB%B6%E7%BF%BB%E5%A2%99)
+* [Chrome](https://github.com/zhengxidong/ss/wiki/Chrome-%E6%8F%92%E4%BB%B6%E7%BF%BB%E5%A2%99)
