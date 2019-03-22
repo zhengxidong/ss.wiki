@@ -89,4 +89,4 @@
 ## 配置 Chrome 的代理
 
 **如需使用 Chrome 浏览器通过代理浏览网页，请参考下面链接：**  
-[Chrome + Proxy SwitchyOmega 设置](7-2-chrome-setup-guide-cn.md)
+[Chrome + Proxy SwitchyOmega 设置](https://github.com/zhengxidong/ss/wiki/Chrome---Proxy-SwitchyOmega-%E8%AE%BE%E7%BD%AE)
