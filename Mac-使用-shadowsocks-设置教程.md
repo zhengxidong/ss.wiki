@@ -13,7 +13,7 @@
 访问 Shadowsocks [下载页面](https://github.com/shadowsocks/ShadowsocksX-NG/releases/)。
 点击最新版本的 `ShadowsocksX-NG.x.x.x.zip` 进行下载 (`x.x.x`为版本号) 。
 
-![下载客户端](files/mac-shadowsocks-images/mac-shadowsockDownload.png)
+![下载客户端](ss/files/mac-shadowsocks-images/mac-shadowsockDownload.png)
 
 或是前往 [客户中心](https://secure.shadowsocks.ch/index.php?rp=/download/category/1/Shadowsocks-.html) 下载
 
