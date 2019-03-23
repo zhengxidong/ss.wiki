@@ -38,17 +38,7 @@
 
 #### 在您的计算机上， 执行下列操作：
 
-**访问 [客户中心使用指南（点我查看）](1-introduction-of-client-portal.md#下載配置文件) 了解如何使用我们的网站下载 `gui-config.json`文件。**
-
-* 将 `gui-config.json` 拖移到和 `Shadowsocks.exe` 同一个文件目录下。
-
-![gui-config.json 拖到和 Shadowsocks.exe 同目录](https://github.com/zhengxidong/ss/blob/master/files/windows-shadowsocks-images/win-together.png)
-
-* 双击 `Shadowsocks.exe` > 右键状态栏 ![ss icon](https://github.com/zhengxidong/ss/blob/master/files/windows-shadowsocks-images/win-icon.png) >  单击 “服务器”  > 即可看到服务器信息已自动填充完成。
-
-![即可看到服务器信息已自动填充完成](https://github.com/zhengxidong/ss/blob/master/files/windows-shadowsocks-images/win-autofill.png)
-
-
+* 双击 `Shadowsocks.exe` > 右键状态栏 ![ss icon](https://github.com/zhengxidong/ss/blob/master/files/windows-shadowsocks-images/win-icon.png) >  单击 “编辑服务器”  > 添加服务器信息。
 
 * 右键状态栏![ss icon](https://github.com/zhengxidong/ss/blob/master/files/windows-shadowsocks-images/win-icon.png) > "启用系统代理”。
 
