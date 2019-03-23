@@ -35,7 +35,7 @@
 
 #### 在您的电脑上， 执行下列操作：
 
-**点击[这里](1-introduction-of-client-portal.md)学习如何使用我们的网站查看节点信息。**
+**点击[这里](https://github.com/zhengxidong/ss#%E8%8A%82%E7%82%B9)查看节点信息。**
 
 * 点击屏幕顶部菜单栏的 ![menu_icon_disabled](https://github.com/zhengxidong/ss/blob/master/files/mac-shadowsocks-images/mac-menu_icon_disabled.png)> "服务器" > "服务器设置"。
 
@@ -50,7 +50,7 @@
 
 #### 可以通过二维码方式单独增加节点， 在您的电脑上， 执行下列操作：
 
-**点击[这里](1-introduction-of-client-portal.md)学习如何使用我们的网站查看二维码。**
+**点击[这里](https://github.com/zhengxidong/ss#%E8%8A%82%E7%82%B9),打开站点查看二维码。**
 
 此二维码同样适用于其他客户端。
 
