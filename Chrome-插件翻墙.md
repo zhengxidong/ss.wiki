@@ -3,22 +3,21 @@
 使用当前方法翻墙的前提需要先翻墙下载谷歌浏览器插件
 
 * 下载SimpleProxy插件
-[SimpleProxy](https://github.com/zhengxidong/ss/blob/master/chrome_extensions/SimpleProxy.crx)
+  [SimpleProxy](https://github.com/zhengxidong/ss/blob/master/chrome_extensions/SimpleProxy.crx)
 
 * 填写配置信息
-
-* 1.选择`https`
-* 2.地址：`www.copyplay.net`
-* 3.端口：`443`
+  * 1.选择`https`
+  * 2.地址：`www.copyplay.net`
+  * 3.端口：`443`
 
 如下图所示
 
-![](https://github.com/zhengxidong/ss/blob/master/files/other-images/SimpleProxy_config.png)
+  ![](https://github.com/zhengxidong/ss/blob/master/files/other-images/SimpleProxy_config.png)
 
 ## SetupVpn插件
 
 * 下载SetupVpn
 
-[SetupVpn](https://github.com/zhengxidong/ss/blob/master/chrome_extensions/Chrome-SetupVPN-3.5.2.crx)
+  [SetupVpn](https://github.com/zhengxidong/ss/blob/master/chrome_extensions/Chrome-SetupVPN-3.5.2.crx)
 
 * 注册登录，然后选择服务器即可
