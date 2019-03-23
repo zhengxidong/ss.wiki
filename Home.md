@@ -17,3 +17,6 @@
 
   [lantern](https://github.com/getlantern/lantern)
 
+* [shadowsocks官方](https://shadowsocks.org)
+* [shadowsocks github](https://github.com/shadowsocks)
+ 
