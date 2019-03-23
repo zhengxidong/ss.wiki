@@ -25,8 +25,6 @@
 
 * 查看节点信息。
 
-![查看你的节点信息。](https://github.com/zhengxidong/ss/blob/master/files/ios-shadowsocks-images/ios-step1.png)
-
 #### Potatso Lite 的设置过程：
 
 * 从 App Store 安装后打开 Potatso Lite。
