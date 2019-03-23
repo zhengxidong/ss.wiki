@@ -15,11 +15,11 @@
 * [Shadowrocket](https://itunes.apple.com/us/app/shadowrocket/id932747118?mt=8) （收费）
 * [Potatso 2](https://itunes.apple.com/us/app/potatso-2/id1162704202?mt=8)（收费）
 
-**App Store 上的 App 由其作者进行维护，并非由我们开发，如有疑问，请联系其作者。**
+**App Store 上的 App 由其作者进行维护，并非由我开发，如有疑问，请联系其作者。**
 
 ## Shadowsocks 配置 - Potatso Lite
 
-#### 登陆我们的[网站](https://secure.shadowsocks.ch), 执行下列操作：
+#### 执行下列操作：
 
 * 单击 [节点](https://github.com/zhengxidong/ss#%E8%8A%82%E7%82%B9)。
 
