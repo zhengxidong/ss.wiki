@@ -1,7 +1,7 @@
 ## Home
 
 ## shadowsocks 服务端
- 
+* CentOS7
 ## shadowsocks 客户端
 
 * [Linux](https://github.com/zhengxidong/ss/wiki/Linux-%E4%BD%BF%E7%94%A8-shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
