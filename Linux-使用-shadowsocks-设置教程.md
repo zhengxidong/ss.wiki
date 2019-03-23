@@ -25,13 +25,11 @@
 
 ## 配置 Shadowsocks 账号
 
-#### 登陆我们的[网站](https://secure.shadowsocks.ch), 执行下列操作：
+#### 执行下列操作：
 
-* 单击 “服务” > "我的服务" > 选择 "你可用的产品/服务"。
+* 单击[节点地址](https://github.com/zhengxidong/ss#%E8%8A%82%E7%82%B9)。
 
-* 查看你的节点信息。
-
-![查看你的节点信息。](files/images/int-portal-productdetail.png)
+* 查看节点信息。
 
 #### 在您的电脑上， 执行下列操作：
 
