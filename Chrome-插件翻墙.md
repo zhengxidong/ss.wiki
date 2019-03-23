@@ -1,11 +1,11 @@
 ## SimpleProxy插件
-### 前提
+* 前提
 使用当前方法翻墙的前提需要先翻墙下载谷歌浏览器插件
 
-### 下载SimpleProxy插件
-[github](https://github.com/zhengxidong/ss/blob/master/chrome_extensions/SimpleProxy.crx)
+* 下载SimpleProxy插件
+[SimpleProxy](https://github.com/zhengxidong/ss/blob/master/chrome_extensions/SimpleProxy.crx)
 
-### 填写配置信息
+* 填写配置信息
 
 * 1.选择`https`
 * 2.地址：`www.copyplay.net`
@@ -17,8 +17,8 @@
 
 ## SetupVpn插件
 
-下载SetupVpn
+* 下载SetupVpn
 
-[github](https://github.com/zhengxidong/ss/blob/master/chrome_extensions/Chrome-SetupVPN-3.5.2.crx)
+[SetupVpn](https://github.com/zhengxidong/ss/blob/master/chrome_extensions/Chrome-SetupVPN-3.5.2.crx)
 
-## 注册登录，然后选择服务器即可
+* 注册登录，然后选择服务器即可
