@@ -25,7 +25,7 @@
 
 * 查看你的节点信息。
 
-![查看你的节点信息。](files/images/int-portal-productdetail.png)
+![查看你的节点信息。](https://github.com/zhengxidong/ss/blob/master/files/ios-shadowsocks-images/ios-step1.png)
 
 #### Potatso Lite 的设置过程：
 
@@ -45,7 +45,7 @@
 * 选择 "Shadowsocks“ > 填写 "服务器" > 填写 "端口" > 选择 "加密" > 填写 "密码" 。
 * 填写 "备注" 为可选项 > 点击右上角的 "✔"， 设置完成。
 
-![选择二维码](files/images/ios-step2.png)
+![选择二维码](https://github.com/zhengxidong/ss/blob/master/files/ios-shadowsocks-images/ios-step2.png)
 
 
 
@@ -55,7 +55,7 @@
 * 当看到左上角出现 VPN 字样时，代表连接成功。
 * **智能路由** 表示可以实现自动代理， 及本来可以访问的网站不会经过代理，推荐日常使用。
 
-![代理填写](files/images/ios-step3.png)
+![代理填写](https://github.com/zhengxidong/ss/blob/master/files/ios-shadowsocks-images/ios-step3.png)
 
 
 ## Shadowsocks 配置 - Shadowrocket
