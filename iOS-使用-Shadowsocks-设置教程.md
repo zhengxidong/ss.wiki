@@ -21,9 +21,9 @@
 
 #### 登陆我们的[网站](https://secure.shadowsocks.ch), 执行下列操作：
 
-* 单击 “服务” > "我的服务" > 选择 "你可用的产品/服务"。
+* 单击 [节点](https://github.com/zhengxidong/ss#%E8%8A%82%E7%82%B9)。
 
-* 查看你的节点信息。
+* 查看节点信息。
 
 ![查看你的节点信息。](https://github.com/zhengxidong/ss/blob/master/files/ios-shadowsocks-images/ios-step1.png)
 
@@ -32,7 +32,7 @@
 * 从 App Store 安装后打开 Potatso Lite。
 * 点击 "立即使用" > "现在添加"。
 
-![从App Store安装后打开 Potatso Lite](files/images/ios-step1.png)
+![从App Store安装后打开 Potatso Lite](https://github.com/zhengxidong/ss/blob/master/files/ios-shadowsocks-images/ios-step1.png)
 
 
 **扫码配置**
