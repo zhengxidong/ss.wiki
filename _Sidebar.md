@@ -12,7 +12,7 @@
 
 * [IOS](https://github.com/zhengxidong/ss/wiki/iOS-%E4%BD%BF%E7%94%A8-Shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
 
-* Android
+* [Android](https://github.com/zhengxidong/ss/wiki/Android-%E4%BD%BF%E7%94%A8-Shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
 
 ## 浏览器
 
