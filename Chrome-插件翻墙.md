@@ -1,8 +1,9 @@
-## 第一种方法
+## SimpleProxy插件
 ### 前提
 使用当前方法翻墙的前提需要先翻墙下载谷歌浏览器插件
 
 ### 下载SimpleProxy插件
+[github](https://github.com/zhengxidong/ss/blob/master/chrome_extensions/SimpleProxy.crx)
 
 ### 填写配置信息
 
@@ -12,4 +13,12 @@
 
 如下图所示
 
-![](https://github.com/zhengxidong/ss/blob/master/images/SimpleProxy_config.png)
+![](https://github.com/zhengxidong/ss/blob/master/files/other-images/SimpleProxy_config.png)
+
+## SetupVpn插件
+
+下载SetupVpn
+
+[github](https://github.com/zhengxidong/ss/blob/master/chrome_extensions/Chrome-SetupVPN-3.5.2.crx)
+
+## 注册登录，然后选择服务器即可
