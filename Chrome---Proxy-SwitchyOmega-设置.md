@@ -16,7 +16,7 @@
 
  ![安装到chrome](files/images/bro-chromeinstall.png)
 
-**如果无法访问**
+**如果无法访问chrome商店**
 
 * 访问 `chrome://extensions/`，请使用 Chrome 浏览器复制粘贴输入地址栏并回车访问。
 
