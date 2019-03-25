@@ -2,7 +2,7 @@
 
 **这里假设您已经配置好 Shadowsocks 客户端，具体请参考**
 
-* [Windows 下安装配置 Shadowsocks 使用教程](2-windows-setup-guide-cn.md)
+* [Windows 下安装配置 Shadowsocks 使用教程](https://github.com/zhengxidong/ss/wiki/Windows-%E4%BD%BF%E7%94%A8-shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
 
 * [macOS 下安装配置 Shadowsocks 使用教程](https://github.com/zhengxidong/ss/wiki/Mac-%E4%BD%BF%E7%94%A8-shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
 
