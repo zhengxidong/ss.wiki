@@ -6,7 +6,7 @@
 
 [macOS 下安裝配置 Shadowsocks 使用教程](https://github.com/zhengxidong/ss/wiki/Mac-%E4%BD%BF%E7%94%A8-shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
 
-[Linux 下安裝配置 Shadowsocks 使用教程](https://github.com/Shadowsocks-Wiki/shadowsocks/blob/master/6-linux-settings.md)
+[Linux 下安裝配置 Shadowsocks 使用教程](https://github.com/zhengxidong/ss/wiki/Linux-%E4%BD%BF%E7%94%A8-shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
 
 注：本文并不適合任何手機上的 Firefox 瀏覽器
 
