@@ -4,7 +4,7 @@
 
 * [Windows 下安装配置 Shadowsocks 使用教程](2-windows-setup-guide-cn.md)
 
-* [macOS 下安装配置 Shadowsocks 使用教程](3-macos-setup-guide-cn.md)
+* [macOS 下安装配置 Shadowsocks 使用教程](https://github.com/zhengxidong/ss/wiki/Mac-%E4%BD%BF%E7%94%A8-shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
 
 * [Linux 下安装配置 Shadowsocks 使用教程](6-linux-setup-guide-cn.md)
 
