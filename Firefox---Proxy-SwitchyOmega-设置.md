@@ -50,7 +50,7 @@
 
 > 本站提供的配置使用了 "GFWList", 可以使大部分无法直接访问的网站默认使用代理，推荐日常使用， 在下文中会包含 "自定义配置规则"。
 
- ![从备份文件中恢复](files/images/bro-switchyomega.png)
+ ![从备份文件中恢复](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-switchyomega.png)
 
 ## 自定义规则
 
@@ -62,4 +62,4 @@
 
 >* 情景模式： 选 "Shadowsocks" 则经过代理， 选 “直接连接” 则不经过代理。
 
-![自定义规则](files/images/bro-swocustomize.png)
+![自定义规则](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-swocustomize.png)
