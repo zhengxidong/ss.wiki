@@ -19,7 +19,7 @@
 **如果无法访问chrome商店**
 
 * 访问 `chrome://extensions/`，请使用 Chrome 浏览器复制粘贴输入地址栏并回车访问。
-
+* 开启开发者模式
 * 在 [Github](https://github.com/FelisCatus/SwitchyOmega/releases) 下载 SwitchyOmega.crx 文件并拖移入`chrome://extensions/` 。
 
 ![使用Guthub](files/images/bro-chrome-useGithub.png)
