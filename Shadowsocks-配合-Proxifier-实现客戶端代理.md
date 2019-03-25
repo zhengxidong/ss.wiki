@@ -20,35 +20,35 @@ Proxifier 是一款功能非常強大的 socks5 客戶端，可以让不支持�
 
 若系统为 10.11，请下载[Beta版 ](https://www.proxifier.com/distr/ProxifierMacBeta.zip)
 
-若 Yosemite 下 Proxifier 不能运行，打开 终端 应用，運行下面的命令然後重啟
+若 Yosemite 下 Proxifier 不能运行，打开 终端 应用，运行下面的命令然后重做
 
 ```
 sudo nvram boot-args="kext-dev-mode=1"
 ```
 
-#### 詳細使用方法：
+#### 详细使用方法：
 
-因為 Windows 和 macOS 的使用方式是一樣的，這裡就只演示 macOS 下的使用方法
+因为 Windows 和 macOS 的使用方式是一样的，这里就只演示 macOS 下的使用方法
 
-首先點擊 `proxies` > `add`
+首先点击 `proxies` > `add`
 
-在其中填寫 `socks5` 的代理地址 `127.0.0.1:1080` 請確保與圖中一致
+在其中填写 `socks5` 的代理地址 `127.0.0.1:1080` 请确保与图中一致
 
 ![](https://ooo.0o0.ooo/2015/11/30/565c75c39e2fa.jpg)
 ![](https://ooo.0o0.ooo/2015/11/30/565c78968c9e6.jpg)
 
-接下來填寫代理規則
+接下来填写代理规则
 
 ![](https://ooo.0o0.ooo/2015/11/30/565c75ed71e81.jpg)
 
-中最重要的就是請將 Shadowsocks 客戶端設置為全局模式
+中最重要的就是请将 Shadowsocks 客戶端设置为全局模式
 
-如圖，點擊*+* 添加 APP，再在 `Action` 中選擇 `Direct`
+如图，点击*+* 添加 APP，再在 `Action` 中选择 `Direct`
 
 ![](https://ooo.0o0.ooo/2015/11/30/565c768b83f1d.jpg)
 
-此時就可以添加其他 APP 了，比如讓 Steam 和 CS:GO 走 Shadowsocks 以降低延遲，那麼如圖：
+此时就可以添加其他 APP 了，比如让 Steam 和 CS:GO 走 Shadowsocks 以降低延迟，那么如图：
 
 ![](https://ooo.0o0.ooo/2015/11/30/565c75451538a.jpg)
 
-確保選擇的是走 `socks5` 就可以了
+确保选择的是走 `socks5` 就可以了
