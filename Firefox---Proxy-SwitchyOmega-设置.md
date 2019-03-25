@@ -6,7 +6,7 @@
 
 * [macOS 下安装配置 Shadowsocks 使用教程](https://github.com/zhengxidong/ss/wiki/Mac-%E4%BD%BF%E7%94%A8-shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
 
-* [Linux 下安装配置 Shadowsocks 使用教程](6-linux-setup-guide-cn.md)
+* [Linux 下安装配置 Shadowsocks 使用教程](https://github.com/zhengxidong/ss/wiki/Linux-%E4%BD%BF%E7%94%A8-shadowsocks-%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
 
 **本文并不适合任何手机上的 Firefox 浏览器。**  
 **本文仅适用于 Firefox Quantum （Firefox 57 以上版本）**
