@@ -1,26 +1,26 @@
-# Shadowsocks 配合 Proxifier 實現客戶端代理
+# Shadowsocks 配合 Proxifier 实现客戶端代理
 
-## 什麼是 Proxifier
+## 什么是 Proxifier
 
-Proxifier 是一款功能非常強大的 socks5 客戶端，可以讓不支持通過代理服務器工作的網絡程序能通過 HTTPS 或 SOCKS 代理或代理鏈。支持64位系統，支持 XP，Vista，Win7，macOS, 支持 socks4，socks5，http 代理協議，支持 TCP，UDP 協議，可以指定端口，指定 IP，指定域名,指定程序等運行模式，兼容性非常好，和 SOCKSCAP 屬於同類軟件，不過 SOCKSCAP 已經很久沒更新了，不支持64位系統。有許多網絡應用程序不支持通過代理服務器工作，Proxifier 解決了這些問題和所有限制，讓您有機會不受任何限制使用你喜愛的軟件。此外，它讓你獲得了額外的網絡安全控制，創建代理隧道，並添加使用更多網絡功能的權力。
+Proxifier 是一款功能非常強大的 socks5 客戶端，可以让不支持通过代理服务器工作的网络程序能通过 HTTPS 或 SOCKS 代理或代理连。支持64位系統，支持 XP，Vista，Win7，macOS, 支持 socks4，socks5，http 代理协议，支持 TCP，UDP 协议，可以指定端口，指定 IP，指定域名,指定程序等运行模式，兼容性非常好，和 SOCKSCAP 属于同类软件，不過 SOCKSCAP 已经很久沒更新了，不支持64位系統。有许多网络应用程序不支持通过代理服务器工作，Proxifier 解決了這些问题和所有限制，让您有机会不受任何限制使用你喜爱的软件。此外，它让你获得了額外的网络安全控制，创建代理隧道，並添加使用更多网络功能的权力。
 
 ## 使用方法
 
 ### Proxifier 下載
 
-官網下載地址：[點擊這裏](http://www.proxifier.com/download.htm)
+官网下载地址：[点击这里](http://www.proxifier.com/download.htm)
 
 #### Windows 版本
 
-軟件分為 Standard Edition 和 Portable Edition 版本，請自行購買註冊碼
+软件分为 Standard Edition 和 Portable Edition 版本，请自行购买注册码
 
 #### macOS 版本
 
-請自行購買註冊碼
+请自行购买注册码
 
-若係統為 10.11，請下載[Beta版 ](https://www.proxifier.com/distr/ProxifierMacBeta.zip)
+若系统为 10.11，请下载[Beta版 ](https://www.proxifier.com/distr/ProxifierMacBeta.zip)
 
-若 Yosemite 下 Proxifier 不能運行，打開 終端 應用，運行下面的命令然後重啟
+若 Yosemite 下 Proxifier 不能运行，打开 终端 应用，運行下面的命令然後重啟
 
 ```
 sudo nvram boot-args="kext-dev-mode=1"
