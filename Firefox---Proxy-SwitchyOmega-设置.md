@@ -11,7 +11,7 @@
 **本文并不适合任何手机上的 Firefox 浏览器。**  
 **本文仅适用于 Firefox Quantum （Firefox 57 以上版本）**
 
-**Firefox 57以下版本請參考 [Firefox 配合 GFWList 实现自动切换代理 （安装 Foxyproxy-standard 扩展)](https://github.com/Shadowsocks-Wiki/shadowsocks/blob/8f8dd4541dc423c9e5f80e33079002dee0d09e0c/7-1-firefox-settings.md)**
+**Firefox 57以下版本請參考 [Firefox 配合 GFWList 实现自动切换代理 （安装 Foxyproxy-standard 扩展)](https://github.com/zhengxidong/ss/wiki/firefox-%E8%AE%BE%E7%BD%AE)**
 
 ## 安装扩展
 
