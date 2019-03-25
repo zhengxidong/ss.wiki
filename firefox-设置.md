@@ -18,21 +18,21 @@
 
 2、安裝後重啟 Firefox ，通過單擊地址欄右側**小狐狸**圖標或者是 Firefox 附件組件 擴展 頁面 **foxyproxy-standard** 的選項按鈕打開擴展的設置界面，如圖
 
-![](bro-setinginterface.png)
+![](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-setinginterface.png)
 
-![](bro-setinginterface1.png)
+![](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-setinginterface1.png)
 
 3、在設置界面 單擊新建代理服務器 ，打開添加代理服務器的頁面，按照下圖所示添加一個 地址為 127.0.0.1 端口為 1080 的 socks v5 的代理
 
-![](bro-setinginterface2.png)
+![](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-setinginterface2.png)
 
 4、在設置界面單擊模式訂閱，再空白處單擊鼠標右鍵，選中添加新的模式訂閱
 
-![](bro-new-subscription.png)
+![](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-new-subscription.png)
 
 5、在添加訂閱的界面，按照如圖所示添加一個 GFWList 的訂閱
 
-![](bro-edit-subscription.png)
+![](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-edit-subscription.png)
 
 然後填入 gfwlist 的地址
 
@@ -42,12 +42,12 @@ https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt
 
 6、返回最開始的設置界面，將工作模式設置為 使用基於其預定模式的代理服務器
 
-![](bro-setinginterface3.png)
+![](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-setinginterface3.png)
 
 7、測試代理是否可用，當網站經過代理時，地址欄的小狐狸會旋轉，而不經過則不會轉動
 
-![](bro-test.gif)
-![](bro-test1.gif)
+![](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-test.gif)
+![](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-test1.gif)
 
 *注：可以通過鼠標中鍵單擊地址欄的小狐狸圖標切換代理模式 *
 *包括 不適用代理（帶禁止圖標的小狐狸）、自動模式、全局模式 *
@@ -60,5 +60,5 @@ https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt
 
 具體看下圖
 
-![](bro-config.jpg)
-![](bro-config1.png)
+![](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-config.jpg)
+![](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-config1.png)
