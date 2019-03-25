@@ -17,11 +17,11 @@
 
 * 首先前往[插件商店页面](https://addons.mozilla.org/en-US/firefox/addon/switchyomega/)安装 "Proxy SwitchyOmega" 扩展。
 
-![安装foxyproxy](files/images/bro-firefoxinstall.png)
+![安装foxyproxy](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-firefoxinstall.png)
 
 * 安装后重启 Firefox > 单击右侧 “打开菜单”图标 >  “附加组件” >  找到 "Proxy SwitchyOmega"  > 点击 ”选项“ 进行配置。
 
-![附加组件](files/images/bro-firefoxAddon.png)
+![附加组件](https://github.com/zhengxidong/ss/blob/master/files/bro-firefox-images/bro-firefoxAddon.png)
 
 ## 扩展的配置
 
